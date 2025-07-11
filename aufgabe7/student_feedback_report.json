@@ -1,0 +1,285 @@
+{
+  "submission_info": {
+    "timestamp": "2025-07-11T21:37:46.456651",
+    "submission_file": "metadata.json",
+    "total_images": 7
+  },
+  "evaluations": {
+    "2edd1de44b8a425b864d778d42b7fd63.png": {
+      "status": "PROCESSED",
+      "predicted_class": "Data-Transfer-Process",
+      "relative_score": {
+        "class_name": "Data-Transfer-Process",
+        "student_total_score": 3.8,
+        "reference_total_score": 3.6,
+        "relative_percentage": 105.55555555555556,
+        "criteria_comparison": {
+          "flow": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "steps": {
+            "student_score": 4,
+            "reference_score": 4,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "dependencies": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "clarity": {
+            "student_score": 4,
+            "reference_score": 4,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "conformance": {
+            "student_score": 4,
+            "reference_score": 3,
+            "difference": 1,
+            "percentage": 133.33333333333331
+          }
+        },
+        "performance_level": "Exzellent"
+      },
+      "detailed_feedback": "📊 BEWERTUNGSERGEBNIS - Data-Transfer-Process\n==================================================\n🎯 Gesamtpunktzahl: 3.8/3.6\n📈 Relative Leistung: 105.6%\n🏆 Leistungsniveau: Exzellent\n\n📋 DETAILLIERTE KRITERIEN-ANALYSE:\n------------------------------\n✅ Flow:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Steps:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 4/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Dependencies:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Clarity:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 4/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Conformance:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 3/5\n   • Differenz: +1.0 📈\n   • Relative Leistung: 133.3%\n\n💡 VERBESSERUNGSVORSCHLÄGE:\n-------------------------\n• Alle Kriterien erfüllen die Mindestanforderungen!\n\n📝 DETAILLIERTES FEEDBACK:\n----------------------\nThe image shows a data transfer process within an SAP environment, which is correctly represented. The process steps such as 'Start of Master Data Update', 'Check Duplicated Key Values', and 'Check Data Values' are clearly shown and accurate. Dependencies like the start time and finish time are also indicated. However, the visual clarity could be improved by removing unnecessary elements and ensuring a cleaner layout. The technical conformance is good, but there is room for improvement in the overall presentation."
+    },
+    "3c7ef0dced7e44ddb88d1cb46750fed3.png": {
+      "status": "PROCESSED",
+      "predicted_class": "Excel-Tabelle",
+      "relative_score": {
+        "class_name": "Excel-Tabelle",
+        "student_total_score": 4.0,
+        "reference_total_score": 4.0,
+        "relative_percentage": 100.0,
+        "criteria_comparison": {
+          "headers": {
+            "student_score": 4,
+            "reference_score": 4,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "values": {
+            "student_score": 4,
+            "reference_score": 4,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "layout": {
+            "student_score": 4,
+            "reference_score": 4,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "formatting": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "completeness": {
+            "student_score": 4,
+            "reference_score": 4,
+            "difference": 0,
+            "percentage": 100.0
+          }
+        },
+        "performance_level": "Exzellent"
+      },
+      "detailed_feedback": "📊 BEWERTUNGSERGEBNIS - Excel-Tabelle\n==================================================\n🎯 Gesamtpunktzahl: 4.0/4.0\n📈 Relative Leistung: 100.0%\n🏆 Leistungsniveau: Exzellent\n\n📋 DETAILLIERTE KRITERIEN-ANALYSE:\n------------------------------\n✅ Headers:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 4/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Values:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 4/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Layout:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 4/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Formatting:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Completeness:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 4/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n💡 VERBESSERUNGSVORSCHLÄGE:\n-------------------------\n• Alle Kriterien erfüllen die Mindestanforderungen!\n\n📝 DETAILLIERTES FEEDBACK:\n----------------------\nThe table has clear headers, accurate and consistent data values, a well-organized layout, appropriate formatting, and contains all required information from the reference. However, the formatting could be improved by adding borders and gridlines for better readability."
+    },
+    "cat-2068462_1280.jpg": {
+      "status": "IGNORED",
+      "reason": "Bewertung mit Punktzahl 0 ignoriert",
+      "predicted_class": "Data Source"
+    },
+    "0e08cf96c4ed4019827fd6df286f477b.png": {
+      "status": "PROCESSED",
+      "predicted_class": "Data-Flow",
+      "relative_score": {
+        "class_name": "Data-Flow",
+        "student_total_score": 3.0,
+        "reference_total_score": 3.7,
+        "relative_percentage": 81.08108108108108,
+        "criteria_comparison": {
+          "entities": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "flows": {
+            "student_score": 3,
+            "reference_score": 4,
+            "difference": -1,
+            "percentage": 75.0
+          },
+          "clarity": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "accuracy": {
+            "student_score": 3,
+            "reference_score": 4,
+            "difference": -1,
+            "percentage": 75.0
+          },
+          "completeness": {
+            "student_score": 3,
+            "reference_score": 4,
+            "difference": -1,
+            "percentage": 75.0
+          }
+        },
+        "performance_level": "Sehr gut"
+      },
+      "detailed_feedback": "📊 BEWERTUNGSERGEBNIS - Data-Flow\n==================================================\n🎯 Gesamtpunktzahl: 3.0/3.7\n📈 Relative Leistung: 81.1%\n🏆 Leistungsniveau: Sehr gut\n\n📋 DETAILLIERTE KRITERIEN-ANALYSE:\n------------------------------\n✅ Entities:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n❌ Flows:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 4/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 75.0%\n\n✅ Clarity:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n❌ Accuracy:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 4/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 75.0%\n\n❌ Completeness:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 4/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 75.0%\n\n💡 VERBESSERUNGSVORSCHLÄGE:\n-------------------------\n• Alle Kriterien erfüllen die Mindestanforderungen!\n\n📝 DETAILLIERTES FEEDBACK:\n----------------------\nThe diagram shows clear representation of processes/entities, correct data flow arrows, good visual clarity, technical accuracy matching the reference, and all components from the reference are present."
+    },
+    "4bcce4b4ec4d4a61b29e1c43b29fdd97.png": {
+      "status": "PROCESSED",
+      "predicted_class": "Data Source",
+      "relative_score": {
+        "class_name": "Data Source",
+        "student_total_score": 4.0,
+        "reference_total_score": 5.0,
+        "relative_percentage": 80.0,
+        "criteria_comparison": {
+          "representation": {
+            "student_score": 4,
+            "reference_score": 5,
+            "difference": -1,
+            "percentage": 80.0
+          },
+          "connection": {
+            "student_score": 3,
+            "reference_score": 5,
+            "difference": -2,
+            "percentage": 60.0
+          },
+          "structure": {
+            "student_score": 4,
+            "reference_score": 5,
+            "difference": -1,
+            "percentage": 80.0
+          },
+          "clarity": {
+            "student_score": 4,
+            "reference_score": 5,
+            "difference": -1,
+            "percentage": 80.0
+          },
+          "accuracy": {
+            "student_score": 4,
+            "reference_score": 5,
+            "difference": -1,
+            "percentage": 80.0
+          }
+        },
+        "performance_level": "Sehr gut"
+      },
+      "detailed_feedback": "📊 BEWERTUNGSERGEBNIS - Data Source\n==================================================\n🎯 Gesamtpunktzahl: 4.0/5.0\n📈 Relative Leistung: 80.0%\n🏆 Leistungsniveau: Sehr gut\n\n📋 DETAILLIERTE KRITERIEN-ANALYSE:\n------------------------------\n❌ Representation:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 5/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 80.0%\n\n❌ Connection:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 5/5\n   • Differenz: -2.0 📉\n   • Relative Leistung: 60.0%\n\n❌ Structure:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 5/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 80.0%\n\n❌ Clarity:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 5/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 80.0%\n\n❌ Accuracy:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 5/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 80.0%\n\n💡 VERBESSERUNGSVORSCHLÄGE:\n-------------------------\n• Connection: Verbesserung erforderlich\n  Aktuell: 60.0% der Musterlösung\n\n📝 DETAILLIERTES FEEDBACK:\n----------------------\nThe data source diagram is well-structured and clearly identifies the data sources, tables, and files. The connection details are present but not fully detailed. The visual clarity is high, and the representation aligns with technical standards."
+    },
+    "0b93cfa432604ba6838db2e25ce34c6d.png": {
+      "status": "PROCESSED",
+      "predicted_class": "Info-Object",
+      "relative_score": {
+        "class_name": "Info-Object",
+        "student_total_score": 3.0,
+        "reference_total_score": 3.0,
+        "relative_percentage": 100.0,
+        "criteria_comparison": {
+          "hierarchy": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "naming": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "layout": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "conformance": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          },
+          "accuracy": {
+            "student_score": 3,
+            "reference_score": 3,
+            "difference": 0,
+            "percentage": 100.0
+          }
+        },
+        "performance_level": "Exzellent"
+      },
+      "detailed_feedback": "📊 BEWERTUNGSERGEBNIS - Info-Object\n==================================================\n🎯 Gesamtpunktzahl: 3.0/3.0\n📈 Relative Leistung: 100.0%\n🏆 Leistungsniveau: Exzellent\n\n📋 DETAILLIERTE KRITERIEN-ANALYSE:\n------------------------------\n✅ Hierarchy:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Naming:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Layout:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Conformance:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n✅ Accuracy:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 3/5\n   • Differenz: +0.0 ➡️\n   • Relative Leistung: 100.0%\n\n💡 VERBESSERUNGSVORSCHLÄGE:\n-------------------------\n• Alle Kriterien erfüllen die Mindestanforderungen!\n\n📝 DETAILLIERTES FEEDBACK:\n----------------------\nThe hierarchical structure is clear and follows the reference model. Object and attribute names are precise and appropriate. The visual layout is well-organized, and the model conforms to the reference structure. The technical accuracy of the relationships and data types is correct."
+    },
+    "0ae69a68b489458d94c8e63116aa4b30.png": {
+      "status": "PROCESSED",
+      "predicted_class": "Data Source",
+      "relative_score": {
+        "class_name": "Data Source",
+        "student_total_score": 4.0,
+        "reference_total_score": 5.0,
+        "relative_percentage": 80.0,
+        "criteria_comparison": {
+          "representation": {
+            "student_score": 4,
+            "reference_score": 5,
+            "difference": -1,
+            "percentage": 80.0
+          },
+          "connection": {
+            "student_score": 3,
+            "reference_score": 5,
+            "difference": -2,
+            "percentage": 60.0
+          },
+          "structure": {
+            "student_score": 4,
+            "reference_score": 5,
+            "difference": -1,
+            "percentage": 80.0
+          },
+          "clarity": {
+            "student_score": 4,
+            "reference_score": 5,
+            "difference": -1,
+            "percentage": 80.0
+          },
+          "accuracy": {
+            "student_score": 4,
+            "reference_score": 5,
+            "difference": -1,
+            "percentage": 80.0
+          }
+        },
+        "performance_level": "Sehr gut"
+      },
+      "detailed_feedback": "📊 BEWERTUNGSERGEBNIS - Data Source\n==================================================\n🎯 Gesamtpunktzahl: 4.0/5.0\n📈 Relative Leistung: 80.0%\n🏆 Leistungsniveau: Sehr gut\n\n📋 DETAILLIERTE KRITERIEN-ANALYSE:\n------------------------------\n❌ Representation:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 5/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 80.0%\n\n❌ Connection:\n   • Ihre Bewertung: 3/5\n   • Musterlösung: 5/5\n   • Differenz: -2.0 📉\n   • Relative Leistung: 60.0%\n\n❌ Structure:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 5/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 80.0%\n\n❌ Clarity:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 5/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 80.0%\n\n❌ Accuracy:\n   • Ihre Bewertung: 4/5\n   • Musterlösung: 5/5\n   • Differenz: -1.0 📉\n   • Relative Leistung: 80.0%\n\n💡 VERBESSERUNGSVORSCHLÄGE:\n-------------------------\n• Connection: Verbesserung erforderlich\n  Aktuell: 60.0% der Musterlösung\n\n📝 DETAILLIERTES FEEDBACK:\n----------------------\nThe data source diagram is clearly identified and represented. Connection details such as the file path and adapter are visible but not fully detailed. The data structure is properly formatted with tables and files listed. The representation is clear and readable, though some fields could be more detailed. The technical accuracy is high, matching the expected standards for a data source diagram."
+    }
+  },
+  "summary": {
+    "total_score": 21.8,
+    "max_possible_score": 24.3,
+    "average_percentage": 91.10610610610611,
+    "processed_images": 6,
+    "ignored_images": 1
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "processing_info": {
+    "timestamp": "2025-07-11T20:13:16.649428",
+    "input_folder": "musterloesung",
+    "total_images": 6,
+    "successful_evaluations": 6,
+    "failed_evaluations": 0,
+    "rejected_images": 0,
+    "off_topic_images": 0
+  },
+  "results": {
+    "Data-Transfer-Process.png": {
+      "prediction_result": {
+        "predicted_class": "Data-Transfer-Process",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.1210387714598537e-44,
+          "Data-Flow": 0.0,
+          "Data-Transfer-Process": 1.0,
+          "Excel-Tabelle": 1.636017795602809e-35,
+          "Info-Object": 3.318274763521167e-42,
+          "Transformation": 2.1211829998899237e-34
+        },
+        "entropy": 2.9361705439839416e-33
+      },
+      "reference_image": "musterloesung/Data-Transfer-Process.png",
+      "evaluation": {
+        "flow": 3,
+        "steps": 4,
+        "dependencies": 3,
+        "clarity": 4,
+        "conformance": 3,
+        "total_score": 3.6,
+        "comment": "The image shows a data transfer process within an SAP environment, which is correctly represented. The process steps such as 'Start of Master Data Update', 'Check Duplicated Key Values', and 'Check Data Values' are clearly shown and accurate. Dependencies like the start time and finish time are also indicated. However, the visual clarity could be improved by removing unnecessary elements and ensuring a cleaner layout. The technical conformance is good but could be better aligned with standard data transfer patterns.",
+        "classification_info": {
+          "predicted_class": "Data-Transfer-Process",
+          "confidence": 1.0,
+          "entropy": 2.9361705439839416e-33,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-11T20:13:23.212071"
+    },
+    "Data-Flow.png": {
+      "prediction_result": {
+        "predicted_class": "Data-Flow",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 2.056902217995038e-11,
+          "Data-Flow": 1.0,
+          "Data-Transfer-Process": 4.263652571870032e-16,
+          "Excel-Tabelle": 2.6587122260723905e-12,
+          "Info-Object": 5.1340523629303525e-14,
+          "Transformation": 1.0113874256319211e-13
+        },
+        "entropy": 2.982776303386412e-10
+      },
+      "reference_image": "musterloesung/Data-Flow.png",
+      "evaluation": {
+        "entities": 3,
+        "flows": 4,
+        "clarity": 3,
+        "accuracy": 4,
+        "completeness": 4,
+        "total_score": 3.7,
+        "comment": "The diagram shows clear representation of entities and data flows. However, some labels are missing or unclear, and there are redundant elements like 'TE5DFHSA11' and 'TE5DMH011'. The overall structure follows the reference closely but lacks precision in labeling and organization.",
+        "classification_info": {
+          "predicted_class": "Data-Flow",
+          "confidence": 1.0,
+          "entropy": 2.982776303386412e-10,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-11T20:13:28.443264"
+    },
+    "Excel-Tabelle.png": {
+      "prediction_result": {
+        "predicted_class": "Excel-Tabelle",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.4256947844515366e-09,
+          "Data-Flow": 6.17177489670162e-11,
+          "Data-Transfer-Process": 5.634881387653313e-17,
+          "Excel-Tabelle": 1.0,
+          "Info-Object": 2.7980574671473968e-14,
+          "Transformation": 8.935860258939312e-20
+        },
+        "entropy": 1.6930199765879992e-08
+      },
+      "reference_image": "musterloesung/Excel-Tabelle.png",
+      "evaluation": {
+        "headers": 4,
+        "values": 4,
+        "layout": 4,
+        "formatting": 3,
+        "completeness": 4,
+        "total_score": 4.0,
+        "comment": "The table has clear column headers, accurate data values, a well-organized layout, appropriate formatting, and contains all required information. The only area needing improvement is the formatting, which could be more consistent.",
+        "classification_info": {
+          "predicted_class": "Excel-Tabelle",
+          "confidence": 1.0,
+          "entropy": 1.6930199765879992e-08,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-11T20:13:33.308927"
+    },
+    "Transformation.png": {
+      "prediction_result": {
+        "predicted_class": "Transformation",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 5.5519934962920854e-15,
+          "Data-Flow": 9.718001371814967e-21,
+          "Data-Transfer-Process": 8.809315325397594e-19,
+          "Excel-Tabelle": 1.1299410103557828e-23,
+          "Info-Object": 3.802416797761289e-21,
+          "Transformation": 1.0
+        },
+        "entropy": 7.13598372111319e-14
+      },
+      "reference_image": "musterloesung/Transformation.png",
+      "evaluation": {
+        "steps": 3,
+        "mapping": 4,
+        "logic": 3,
+        "organization": 4,
+        "implementation": 3,
+        "total_score": 3.6,
+        "comment": "The transformation steps appear to be correctly ordered and the data mapping is clear and accurate. The business logic is present but could benefit from more detailed conditions. The organization of the transformation process is good, but there is room for improvement in readability. The technical implementation shows feasibility but lacks some detail.",
+        "classification_info": {
+          "predicted_class": "Transformation",
+          "confidence": 1.0,
+          "entropy": 7.13598372111319e-14,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-11T20:13:38.615606"
+    },
+    "Info-Object.png": {
+      "prediction_result": {
+        "predicted_class": "Info-Object",
+        "confidence": 0.9999998807907104,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.1559408812089611e-11,
+          "Data-Flow": 8.089170933089918e-08,
+          "Data-Transfer-Process": 1.2127351567414735e-08,
+          "Excel-Tabelle": 2.2635959773253944e-09,
+          "Info-Object": 0.9999998807907104,
+          "Transformation": 3.408068938171027e-09
+        },
+        "entropy": 9.89315113938537e-07
+      },
+      "reference_image": "musterloesung/Info-Object.png",
+      "evaluation": {
+        "hierarchy": 3,
+        "naming": 3,
+        "layout": 3,
+        "conformance": 3,
+        "accuracy": 3,
+        "total_score": 3.0,
+        "comment": "The hierarchical structure is clear and follows the reference model. Object and attribute names are precise and appropriate. The visual layout is well-organized, but there are some redundant entries that could be removed for better clarity. The model conforms to the reference model structure, but the redundancy in dates could be improved for technical accuracy.",
+        "classification_info": {
+          "predicted_class": "Info-Object",
+          "confidence": 0.9999998807907104,
+          "entropy": 9.89315113938537e-07,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-11T20:13:44.274704"
+    },
+    "Data Source.png": {
+      "prediction_result": {
+        "predicted_class": "Data Source",
+        "confidence": 1.0,
+        "is_valid": true,
+        "rejection_reasons": [],
+        "all_probabilities": {
+          "Data Source": 1.0,
+          "Data-Flow": 4.140769366308788e-18,
+          "Data-Transfer-Process": 1.002895434886482e-23,
+          "Excel-Tabelle": 3.827418412555061e-21,
+          "Info-Object": 2.876641633231536e-11,
+          "Transformation": 1.4762735819216044e-18
+        },
+        "entropy": 3.656173586324118e-10
+      },
+      "reference_image": "musterloesung/Data Source.png",
+      "evaluation": {
+        "representation": 5,
+        "connection": 5,
+        "structure": 5,
+        "clarity": 5,
+        "accuracy": 5,
+        "total_score": 5.0,
+        "comment": "The image is a detailed and accurate representation of a data source diagram. All elements such as data flow objects, data store objects, and extraction properties are clearly identified and formatted correctly. The connection details, data structure, and visual clarity are all top-notch.",
+        "classification_info": {
+          "predicted_class": "Data Source",
+          "confidence": 1.0,
+          "entropy": 3.656173586324118e-10,
+          "screening_result": "ACCEPT"
+        }
+      },
+      "timestamp": "2025-07-11T20:13:49.543396"
+    }
+  }
+}
